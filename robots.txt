@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spaceid-interior.github.io/spaceid-estimate-calc/sitemap.xml

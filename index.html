@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>인천·부천 인테리어 평수별 셀프 예상 견적기 | 공간ID인테리어</title>
+<meta name="description" content="아파트 18평·32평, 상가 45평·60평, 농막주택 25평 인테리어 공사비를 공종별로 골라 계산해 보는 무료 셀프 예상 견적기. 실측 기준 ±10% 참고 범위로 공사비를 미리 확인하고 인천·부천 무료 방문 실측을 문의하세요.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="공간ID인테리어">
+<meta name="theme-color" content="#faf7f2">
+<link rel="canonical" href="https://spaceid-interior.github.io/spaceid-estimate-calc/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="공간ID인테리어">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://spaceid-interior.github.io/spaceid-estimate-calc/">
+<meta property="og:title" content="인천·부천 인테리어 평수별 셀프 예상 견적기 | 공간ID인테리어">
+<meta property="og:description" content="아파트·상가·농막주택 인테리어 공사비를 공종별로 골라 계산해 보는 무료 예상 견적기. 실측 기준 ±10% 참고 범위와 부가세 포함 금액을 바로 확인하세요.">
+<meta property="og:image" content="https://spaceid-interior.github.io/spaceid-estimate-calc/assets/og-estimate.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="공간ID인테리어 평수별 셀프 예상 견적기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="인천·부천 인테리어 평수별 셀프 예상 견적기 | 공간ID인테리어">
+<meta name="twitter:description" content="아파트·상가·농막주택 인테리어 공사비를 공종별로 골라 계산해 보는 무료 예상 견적기.">
+<meta name="twitter:image" content="https://spaceid-interior.github.io/spaceid-estimate-calc/assets/og-estimate.png">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  --paper: #faf7f2;
+  --paper-2: #f2ece3;
+  --card: #fffdfa;
+  --ink: #23252a;
+  --ink-soft: #4b4d53;
+  --muted: #736d63;
+  --faint: #9a9488;
+  --line: #e3dacd;
+  --line-strong: #cfc3b2;
+  --bronze: #9a6a41;
+  --bronze-2: #c9a277;
+  --bronze-deep: #7f5633;
+  --bronze-soft: #f3e7d8;
+  --charcoal: #23252a;
+  --on-charcoal: #f4efe7;
+  --on-charcoal-soft: #c9c2b6;
+  --on-charcoal-faint: #9c968b;
+  --shadow: 0 18px 44px -28px rgba(35, 37, 42, .5);
+  --shadow-soft: 0 10px 30px -22px rgba(35, 37, 42, .45);
+  --radius: 20px;
+  --serif: "Hahmlet", "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", Georgia, "Batang", serif;
+  --sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #191a1c;
+    --paper-2: #222428;
+    --card: #1e2023;
+    --ink: #f0eae1;
+    --ink-soft: #cfc8bc;
+    --muted: #9c9488;
+    --faint: #7d776d;
+    --line: #33353a;
+    --line-strong: #46484d;
+    --bronze: #d7ab7d;
+    --bronze-2: #b98f62;
+    --bronze-deep: #e6bd92;
+    --bronze-soft: #33291f;
+    --charcoal: #0f1012;
+    --on-charcoal: #f0eae1;
+    --on-charcoal-soft: #cfc8bc;
+    --on-charcoal-faint: #9c9488;
+    --shadow: 0 18px 44px -28px rgba(0, 0, 0, .9);
+    --shadow-soft: 0 10px 30px -22px rgba(0, 0, 0, .8);
+  }
+}
+
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; background: var(--paper); overflow-x: clip; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.65;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  overflow-x: clip;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd, dt, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; touch-action: manipulation; }
+a { color: inherit; }
+svg { display: block; }
+:focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+
+/* ── 상단 바 ─────────────────────────────────────── */
+.top {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(250, 247, 242, .9);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+@media (prefers-color-scheme: dark) { .top { background: rgba(25, 26, 28, .9); } }
+.top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 58px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.brand-mark {
+  flex: none; width: 30px; height: 30px; border-radius: 8px; background: var(--charcoal);
+  color: var(--bronze-2); display: inline-flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 800; letter-spacing: .02em;
+}
+.brand-name { font-weight: 800; font-size: 15.5px; letter-spacing: -0.02em; white-space: nowrap; }
+.top-link {
+  flex: none; display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line-strong);
+  font-size: 13px; font-weight: 700; color: var(--ink); text-decoration: none; white-space: nowrap;
+  transition: background-color .16s ease, border-color .16s ease;
+}
+.top-link:hover { background: var(--paper-2); border-color: var(--bronze); }
+
+/* ── 인트로 ─────────────────────────────────────── */
+.intro { padding: 46px 2px 26px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12.5px; font-weight: 700; letter-spacing: .08em; color: var(--bronze);
+}
+.eyebrow::before { content: ""; width: 22px; height: 1px; background: var(--bronze); }
+.intro h1 {
+  margin-top: 14px;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.24;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+.intro h1 .accent { color: var(--bronze); }
+.lede { margin-top: 14px; max-width: 660px; font-size: 16.5px; line-height: 1.75; color: var(--ink-soft); }
+.facts { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+.facts li {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 999px; background: var(--paper-2);
+  font-size: 12.5px; font-weight: 600; color: var(--ink-soft);
+}
+.facts li::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--bronze); }
+
+/* ── 카드 공통 ──────────────────────────────────── */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(20px, 2.6vw, 28px);
+  box-shadow: var(--shadow-soft);
+}
+.step { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; color: var(--bronze); }
+.card-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.card-head h2 { margin-top: 5px; font-family: var(--serif); font-size: clamp(21px, 2.4vw, 25px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.3; }
+.card-sub { margin-top: 8px; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+
+/* ── STEP 01 유형·평수 ──────────────────────────── */
+.setup-card { margin-bottom: 22px; }
+.field { margin-top: 20px; }
+.field-label { margin-bottom: 9px; font-size: 12.5px; font-weight: 700; color: var(--muted); letter-spacing: .03em; }
+.seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.type-btn {
+  min-height: 48px; padding: 0 8px; border-radius: 13px;
+  border: 1px solid var(--line-strong); background: var(--card);
+  font-size: 15px; font-weight: 700; letter-spacing: -0.02em;
+  transition: background-color .16s ease, color .16s ease, border-color .16s ease, transform .1s ease;
+}
+.type-btn:hover { border-color: var(--bronze); }
+.type-btn:active { transform: scale(.98); }
+.type-btn[aria-pressed="true"] { background: var(--charcoal); color: var(--on-charcoal); border-color: var(--charcoal); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  min-height: 44px; padding: 0 18px; border-radius: 999px;
+  border: 1px solid var(--line-strong); background: var(--card);
+  font-size: 14.5px; font-weight: 700; letter-spacing: -0.01em;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background-color .16s ease, color .16s ease, border-color .16s ease, transform .1s ease;
+}
+.chip:hover { border-color: var(--bronze); }
+.chip:active { transform: scale(.97); }
+.chip[aria-pressed="true"] { background: var(--charcoal); color: var(--on-charcoal); border-color: var(--charcoal); }
+
+.custom { margin-top: 16px; padding: 16px 18px 14px; border-radius: 16px; background: var(--paper-2); }
+.custom-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.custom-top span { font-size: 12.5px; font-weight: 700; color: var(--muted); letter-spacing: .03em; }
+.custom-top strong { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--ink); }
+.slider-row { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+.sl-end { flex: none; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+input[type="range"] {
+  -webkit-appearance: none; appearance: none;
+  flex: 1; min-width: 0; height: 44px; margin: 0; background: transparent; cursor: pointer;
+  --pct: 25.7%;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px; border-radius: 999px;
+  background: linear-gradient(to right, var(--bronze) 0 var(--pct), var(--line-strong) var(--pct) 100%);
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 26px; height: 26px; margin-top: -10px; border-radius: 50%;
+  background: var(--charcoal); border: 3px solid var(--card);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
+}
+input[type="range"]::-moz-range-track { height: 6px; border-radius: 999px; background: var(--line-strong); }
+input[type="range"]::-moz-range-progress { height: 6px; border-radius: 999px; background: var(--bronze); }
+input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--charcoal); border: 3px solid var(--card); }
+.custom-note { margin-top: 6px; font-size: 12px; line-height: 1.55; color: var(--muted); }
+
+/* ── 레이아웃 ──────────────────────────────────── */
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.main-col { min-width: 0; }
+.side-col { min-width: 0; }
+
+/* ── 요약 카드 ──────────────────────────────────── */
+.summary {
+  position: relative; overflow: hidden;
+  background: var(--charcoal); color: var(--on-charcoal);
+  border-radius: 22px; padding: clamp(22px, 2.8vw, 30px);
+  box-shadow: var(--shadow);
+}
+.summary::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
+  background: linear-gradient(90deg, var(--bronze) 0%, var(--bronze-2) 100%);
+}
+.sum-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.sum-kicker { font-size: 13px; font-weight: 600; color: var(--on-charcoal-soft); letter-spacing: .02em; }
+.sum-tag {
+  flex: none; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(244, 239, 231, .3);
+  font-size: 11.5px; font-weight: 600; color: var(--on-charcoal-soft); white-space: nowrap;
+}
+.sum-range {
+  margin-top: 16px; color: #fff;
+  font-size: clamp(27px, 4.4vw, 40px); font-weight: 800; line-height: 1.18; letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-color-scheme: dark) { .sum-range { color: #fbf7ef; } }
+.sum-vat { margin-top: 8px; font-size: 13.5px; color: var(--on-charcoal-soft); font-variant-numeric: tabular-nums; }
+.sum-meta {
+  margin-top: 20px; padding-top: 18px; border-top: 1px solid rgba(244, 239, 231, .14);
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+}
+.sum-meta dt { font-size: 11.5px; color: var(--on-charcoal-faint); letter-spacing: .03em; }
+.sum-meta dd { margin-top: 3px; font-size: 14px; font-weight: 700; color: var(--on-charcoal); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.sum-note { margin-top: 18px; font-size: 12px; line-height: 1.65; color: var(--on-charcoal-faint); }
+.sum-cta {
+  margin-top: 18px; display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 46px; padding: 0 18px; border-radius: 13px;
+  background: var(--bronze-2); color: #23252a;
+  font-size: 14.5px; font-weight: 800; text-decoration: none;
+  transition: transform .12s ease, filter .16s ease;
+}
+.sum-cta:hover { filter: brightness(1.05); }
+.sum-cta:active { transform: scale(.98); }
+.sum-cta .arr { transition: transform .16s ease; }
+.sum-cta:hover .arr { transform: translateX(3px); }
+
+/* ── 공종 목록 ──────────────────────────────────── */
+.mini-btn {
+  flex: none; min-height: 36px; padding: 0 14px; border-radius: 999px;
+  border: 1px solid var(--line-strong); background: var(--card);
+  font-size: 12.5px; font-weight: 700; color: var(--ink);
+  transition: border-color .16s ease, background-color .16s ease, opacity .16s ease;
+}
+.mini-btn:hover:not(:disabled) { border-color: var(--bronze); background: var(--paper-2); }
+.mini-btn:disabled { opacity: .42; cursor: default; }
+
+.trades { margin-top: 18px; }
+.trade { padding: 16px 0; border-top: 1px solid var(--line); transition: opacity .2s ease; }
+.trade:first-child { border-top: 0; padding-top: 4px; }
+.t-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.t-name { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.4; min-width: 0; }
+.t-right { display: inline-flex; align-items: center; gap: 4px; }
+.t-amt { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.t-desc { margin-top: 2px; padding-right: 56px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+.t-bar { margin-top: 10px; display: grid; grid-template-columns: minmax(0, 1fr) 36px; align-items: center; gap: 10px; }
+.t-track { display: block; height: 5px; border-radius: 999px; background: var(--paper-2); overflow: hidden; }
+.t-fill { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--bronze-2); transition: width .28s ease; }
+.t-share { font-size: 11.5px; color: var(--faint); text-align: right; font-variant-numeric: tabular-nums; }
+
+.trade.off .t-name { color: var(--muted); }
+.trade.off .t-desc { color: var(--faint); }
+.trade.off .t-amt { color: var(--faint); font-weight: 700; }
+.trade.off .t-fill { width: 0 !important; }
+.trade.off .t-share { color: var(--line-strong); }
+
+.sw { flex: none; width: 52px; height: 44px; margin: -8px -3px -8px 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; }
+.sw-track {
+  position: relative; display: block; width: 46px; height: 28px; border-radius: 999px;
+  background: var(--line-strong); transition: background-color .18s ease;
+}
+.sw-knob {
+  position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .22);
+  transition: transform .18s ease;
+}
+.sw[aria-checked="true"] .sw-track { background: var(--bronze); }
+.sw[aria-checked="true"] .sw-knob { transform: translateX(18px); }
+@media (prefers-color-scheme: dark) { .sw-knob { background: #e9e4da; } }
+
+.trades-foot { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); font-size: 12px; line-height: 1.6; color: var(--faint); }
+
+/* ── 하단 2단 (체크리스트 + 안내·FAQ) ─────────────── */
+.bottom-grid { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; }
+.bottom-right { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+
+.chk-count { flex: none; font-size: 13.5px; font-weight: 800; color: var(--bronze); font-variant-numeric: tabular-nums; }
+.chk-progress { margin-top: 16px; height: 6px; border-radius: 999px; background: var(--paper-2); overflow: hidden; }
+.chk-progress span { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--bronze); transition: width .25s ease; }
+.checks { margin-top: 10px; }
+.check-item {
+  display: flex; align-items: flex-start; gap: 12px; width: 100%; min-height: 48px;
+  padding: 12px 2px; text-align: left; border-top: 1px solid var(--line);
+  transition: transform .1s ease;
+}
+.checks li:first-child .check-item { border-top: 0; }
+.check-item:active { transform: scale(.99); }
+.chk-box {
+  flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 7px;
+  border: 1.5px solid var(--line-strong); background: var(--card);
+  display: inline-flex; align-items: center; justify-content: center; color: transparent;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.chk-box svg { width: 14px; height: 14px; }
+.check-item[aria-checked="true"] .chk-box { background: var(--bronze); border-color: var(--bronze); color: #fff; }
+.chk-t { font-size: 14.5px; line-height: 1.55; letter-spacing: -0.01em; }
+.check-item[aria-checked="true"] .chk-t { color: var(--muted); }
+.chk-foot { margin-top: 10px; display: flex; justify-content: flex-end; }
+.chk-reset { font-size: 12.5px; font-weight: 700; color: var(--muted); padding: 8px 4px; text-decoration: underline; text-underline-offset: 3px; }
+.chk-reset:disabled { opacity: .35; cursor: default; text-decoration: none; }
+
+.notes { background: var(--paper-2); border-radius: var(--radius); padding: clamp(20px, 2.4vw, 26px); }
+.notes h2 { font-family: var(--serif); font-size: 19px; font-weight: 700; letter-spacing: -0.02em; }
+.notes ul { margin-top: 12px; display: flex; flex-direction: column; gap: 7px; }
+.notes li { position: relative; padding-left: 14px; font-size: 13px; line-height: 1.7; color: var(--ink-soft); }
+.notes li::before { content: ""; position: absolute; left: 0; top: 9px; width: 4px; height: 4px; border-radius: 50%; background: var(--bronze); }
+.notes li strong { font-weight: 700; color: var(--ink); }
+
+.faq { margin-top: 4px; }
+.faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 52px; padding: 10px 0; list-style: none; cursor: pointer;
+  border-top: 1px solid var(--line); font-size: 14.5px; font-weight: 700; letter-spacing: -0.01em;
+}
+.faq details:first-of-type summary { border-top: 0; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .chev { flex: none; width: 18px; height: 18px; color: var(--muted); transition: transform .18s ease; }
+.faq details[open] summary .chev { transform: rotate(180deg); }
+.faq details p { padding: 0 0 14px; font-size: 13.5px; line-height: 1.7; color: var(--muted); }
+
+/* ── CTA ───────────────────────────────────────── */
+.cta { margin-top: 40px; }
+.cta-head { max-width: 700px; }
+.cta-head h2 { margin-top: 6px; font-family: var(--serif); font-size: clamp(24px, 3.4vw, 32px); font-weight: 700; line-height: 1.3; letter-spacing: -0.03em; }
+.cta-head p { margin-top: 10px; font-size: 15px; line-height: 1.7; color: var(--ink-soft); }
+.cta-grid { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.cta-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+  padding: clamp(22px, 3vw, 30px); border-radius: 22px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  text-decoration: none; box-shadow: var(--shadow);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.cta-card:hover { transform: translateY(-2px); border-color: var(--bronze); }
+.cta-primary { background: var(--charcoal); color: var(--on-charcoal); border-color: var(--charcoal); }
+.cta-primary:hover { border-color: var(--bronze-2); }
+.cta-badge {
+  display: inline-flex; align-items: center; padding: 4px 11px; border-radius: 999px;
+  background: var(--bronze-soft); color: var(--bronze-deep);
+  font-size: 12px; font-weight: 800; letter-spacing: .02em;
+}
+.cta-primary .cta-badge { background: var(--bronze-2); color: #23252a; }
+.cta-kicker { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
+.cta-primary .cta-kicker { color: var(--bronze-2); }
+.cta-card h3 { font-family: var(--serif); font-size: clamp(20px, 2.3vw, 25px); font-weight: 700; line-height: 1.38; letter-spacing: -0.025em; }
+.cta-text { font-size: 14px; line-height: 1.7; color: var(--ink-soft); }
+.cta-primary .cta-text { color: var(--on-charcoal-soft); }
+.cta-btn {
+  margin-top: auto; display: inline-flex; align-items: center; gap: 8px;
+  min-height: 46px; padding: 0 20px; border-radius: 999px;
+  background: var(--bronze); color: #fff;
+  font-size: 14.5px; font-weight: 800;
+}
+.cta-btn .arr { transition: transform .16s ease; }
+.cta-card:hover .cta-btn .arr { transform: translateX(3px); }
+.cta-primary .cta-btn { background: var(--bronze-2); color: #23252a; }
+.cta-links {
+  margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;
+  font-size: 13px; color: var(--muted);
+}
+.cta-links span { font-weight: 700; color: var(--ink-soft); }
+.cta-links a {
+  display: inline-flex; align-items: center; min-height: 34px; padding: 0 12px; border-radius: 999px;
+  border: 1px solid var(--line-strong); color: var(--ink); text-decoration: none; font-weight: 600;
+  transition: border-color .16s ease, background-color .16s ease;
+}
+.cta-links a:hover { border-color: var(--bronze); background: var(--paper-2); }
+
+/* ── 푸터 ───────────────────────────────────────── */
+.foot { margin-top: 44px; border-top: 1px solid var(--line); padding: 26px 0 46px; font-size: 12.5px; color: var(--muted); }
+.foot-inner { display: flex; flex-direction: column; gap: 8px; }
+.foot strong { color: var(--ink-soft); font-weight: 700; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.foot-links a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.foot-links a:hover { color: var(--bronze); }
+
+/* ── 데스크톱 ───────────────────────────────────── */
+@media (min-width: 900px) {
+  .wrap { width: min(1080px, 100% - 64px); }
+  .intro { padding: 58px 2px 30px; }
+  .layout {
+    grid-template-columns: minmax(0, 1fr) 384px;
+    grid-template-areas: "main side";
+    gap: 24px;
+    align-items: stretch;
+  }
+  .main-col { grid-area: main; }
+  .side-col { grid-area: side; }
+  .summary { position: sticky; top: 78px; }
+  .bottom-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+  .cta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+}
+
+@media (max-width: 899px) {
+  .side-col { margin-top: 0; }
+  .summary { position: static; }
+  .t-desc { padding-right: 0; }
+}
+
+@media (max-width: 420px) {
+  .wrap { width: calc(100% - 32px); }
+  .intro { padding: 32px 0 20px; }
+  .lede { font-size: 15.5px; }
+  .card { padding: 18px 16px; border-radius: 18px; }
+  .summary { padding: 22px 18px; border-radius: 20px; }
+  .sum-meta { gap: 6px; }
+  .sum-meta dd { font-size: 13px; }
+  .t-name { font-size: 15.5px; }
+  .t-amt { font-size: 14.5px; }
+  .type-btn { font-size: 14.5px; }
+  .chip { padding: 0 15px; }
+  .cta-card { padding: 22px 18px; border-radius: 20px; }
+  .cta-btn { width: 100%; justify-content: center; }
+  .sum-cta { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://spaceid-interior.github.io/spaceid-estimate-calc/#app",
+      "name": "인천·부천 인테리어 평수별 셀프 예상 견적기",
+      "url": "https://spaceid-interior.github.io/spaceid-estimate-calc/",
+      "applicationCategory": "HouseAndGardenApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko-KR",
+      "description": "아파트 18평·32평, 상가 45평·60평, 농막주택 25평 인테리어 공사비를 공종별로 골라 계산해 보는 무료 예상 견적기.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "공간ID인테리어",
+        "sameAs": [
+          "https://blog.naver.com/clroom",
+          "https://www.instagram.com/_space_id/"
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://spaceid-interior.github.io/spaceid-estimate-calc/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "이 견적기는 어떤 기준으로 계산되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "공간ID인테리어가 실제로 작성한 아파트(18평·32평), 상가(45평·60평), 농막주택(25평) 견적의 공종별 금액을 기준으로 합니다. 포함할 공종을 켜고 끄면 합계가 실시간으로 다시 계산됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "표시 금액에 부가세가 포함되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "표시 금액은 부가세(VAT) 별도인 공급가액입니다. 부가세를 포함한 금액은 요약 카드에 함께 표시하며, 공급가액의 10%입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "±10% 범위는 무슨 뜻인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "실측 기준 견적을 중심으로 현장 상태·자재 선택·물량 차이를 감안해 최소~최대 범위로 보여 드리는 것입니다. 실제 견적은 방문 실측 후 확정됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "방문 실측 비용은 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "인천·부평·부천 지역 방문 실측과 견적은 무료입니다. 네이버 블로그로 문의해 주세요." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">ID</span>
+      <span class="brand-name">공간ID인테리어</span>
+    </div>
+    <a class="top-link" href="https://blog.naver.com/clroom" target="_blank" rel="noopener">무료 실측 문의 <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+
+<main>
+
+  <section class="intro wrap">
+    <p class="eyebrow">공간ID인테리어 · 셀프 견적 도우미</p>
+    <h1>인천·부천 인테리어<br><span class="accent">평수별 셀프 예상 견적기</span></h1>
+    <p class="lede">아파트 18·32평, 상가 45·60평, 농막주택 25평의 실제 시공 견적을 기준으로 원하는 공종만 골라 예상 공사비 범위를 바로 확인해 보세요. 인천·부천 방문 실측은 무료입니다.</p>
+    <ul class="facts">
+      <li>실제 견적 5종 기준</li>
+      <li>공종별 ON·OFF</li>
+      <li>부가세 별도</li>
+      <li>±10% 참고 범위</li>
+    </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="setupTitle">
+    <div class="card setup-card">
+      <div class="card-head">
+        <div>
+          <p class="step">STEP 01</p>
+          <h2 id="setupTitle">유형과 평수 선택</h2>
+        </div>
+      </div>
+      <div class="field">
+        <p class="field-label" id="typeLabel">공간 유형</p>
+        <div class="seg" role="group" aria-labelledby="typeLabel">
+          <button type="button" class="type-btn" data-type="apt" aria-pressed="true">아파트</button>
+          <button type="button" class="type-btn" data-type="commercial" aria-pressed="false">상가</button>
+          <button type="button" class="type-btn" data-type="farm" aria-pressed="false">농막주택</button>
+        </div>
+      </div>
+      <div class="field">
+        <p class="field-label">평수</p>
+        <div class="chips" id="pyeongChips" role="group" aria-label="평수 선택"></div>
+        <div class="custom" id="customPanel" hidden>
+          <div class="custom-top">
+            <span>직접 입력</span>
+            <strong id="customVal">24평</strong>
+          </div>
+          <div class="slider-row">
+            <span class="sl-end">15평</span>
+            <input type="range" id="customRange" min="15" max="50" step="1" value="24" aria-label="평수 직접 입력">
+            <span class="sl-end">50평</span>
+          </div>
+          <p class="custom-note" id="customNote">18평·32평 실측 견적을 평수에 맞춰 비례 계산한 참고값입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+
+    <aside class="side-col" aria-label="예상 공사비 요약">
+      <div class="summary">
+        <div class="sum-top">
+          <p class="sum-kicker">예상 공사비 범위</p>
+          <span class="sum-tag">부가세 별도</span>
+        </div>
+        <p class="sum-range" id="heroRange" aria-live="polite">3,121만 ~ 3,815만원</p>
+        <p class="sum-vat" id="heroVat">부가세 포함 시 3,433만 ~ 4,197만원</p>
+        <dl class="sum-meta">
+          <div><dt>유형·평수</dt><dd id="metaType">아파트 18평</dd></div>
+          <div><dt>평당</dt><dd id="metaPer">약 193만원</dd></div>
+          <div><dt>선택 공종</dt><dd id="metaCount">10 / 10</dd></div>
+        </dl>
+        <p class="sum-note">실측 기준 견적에 ±10% 범위를 적용한 참고 금액입니다. 자재 브랜드·등급, 철거·확장 범위, 현장 상태에 따라 실제 견적은 달라집니다.</p>
+        <a class="sum-cta" href="https://blog.naver.com/clroom" target="_blank" rel="noopener">📐 무료 방문 실측 문의 <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <section class="card" aria-labelledby="tradesTitle">
+        <div class="card-head">
+          <div>
+            <p class="step">STEP 02</p>
+            <h2 id="tradesTitle">포함할 공종 선택</h2>
+          </div>
+          <button type="button" class="mini-btn" id="allOn">전체 포함</button>
+        </div>
+        <p class="card-sub">빼고 싶은 공종은 오른쪽 스위치를 꺼 주세요. 공종별 금액과 합계가 바로 바뀝니다.</p>
+        <ul class="trades" id="trades"></ul>
+        <p class="trades-foot">공종별 금액은 실측 견적서의 공종별 합계를 만원 단위로 반올림한 참고값입니다. 막대는 선택한 공종 중 해당 공종의 비중을 나타냅니다.</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="wrap bottom-grid">
+
+    <section class="card" aria-labelledby="checkTitle">
+      <div class="card-head">
+        <div>
+          <p class="step">STEP 03</p>
+          <h2 id="checkTitle">실측 전 셀프 체크리스트</h2>
+        </div>
+        <span class="chk-count" id="chkCount">0 / 8</span>
+      </div>
+      <div class="chk-progress" aria-hidden="true"><span id="chkBar"></span></div>
+      <p class="card-sub">체크한 내용은 이 브라우저에 자동으로 저장됩니다.</p>
+      <ul class="checks" id="checks"></ul>
+      <div class="chk-foot"><button type="button" class="chk-reset" id="chkReset" disabled>체크리스트 초기화</button></div>
+    </section>
+
+    <div class="bottom-right">
+      <section class="notes" aria-labelledby="notesTitle">
+        <h2 id="notesTitle">알아두세요</h2>
+        <ul>
+          <li>이 견적기는 공간ID인테리어가 실제로 작성한 <strong>아파트 18평·32평, 상가 45평·60평, 농막주택 25평</strong> 견적을 기준으로 만든 참고용 계산기입니다.</li>
+          <li>표시 금액은 <strong>부가세(VAT) 별도</strong>인 공급가액이며, 실측 기준 견적에서 <strong>±10% 범위</strong>로 나타냅니다. 부가세 포함 금액도 함께 표시합니다.</li>
+          <li>자재 브랜드·등급, 철거·확장 범위, 층수·양중 조건, 현장 상태와 물량에 따라 실제 견적은 달라질 수 있습니다.</li>
+          <li>아파트의 ‘기타 평수’는 18평·32평 실측 견적을 평수에 맞춰 비례 계산한 참고값입니다.</li>
+          <li>정확한 공사비는 무료 방문 실측 후 확정됩니다.</li>
+        </ul>
+      </section>
+
+      <section class="card faq" aria-labelledby="faqTitle">
+        <p class="step">FAQ</p>
+        <h2 id="faqTitle" style="margin-top:5px;font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:-0.02em;">자주 묻는 질문</h2>
+        <div style="margin-top:10px;">
+          <details open>
+            <summary>이 견적기는 어떤 기준으로 계산되나요?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <p>공간ID인테리어가 실제로 작성한 아파트(18평·32평), 상가(45평·60평), 농막주택(25평) 견적의 공종별 금액을 기준으로 합니다. 포함할 공종을 켜고 끄면 합계가 실시간으로 다시 계산됩니다.</p>
+          </details>
+          <details>
+            <summary>표시 금액에 부가세가 포함되나요?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <p>표시 금액은 부가세(VAT) 별도인 공급가액입니다. 부가세를 포함한 금액은 요약 카드에 함께 표시하며, 공급가액의 10%입니다.</p>
+          </details>
+          <details>
+            <summary>±10% 범위는 무슨 뜻인가요?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <p>실측 기준 견적을 중심으로 현장 상태·자재 선택·물량 차이를 감안해 최소~최대 범위로 보여 드리는 것입니다. 실제 견적은 방문 실측 후 확정됩니다.</p>
+          </details>
+          <details>
+            <summary>방문 실측 비용은 있나요?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <p>인천·부평·부천 지역 방문 실측과 견적은 무료입니다. 네이버 블로그로 문의해 주세요.</p>
+          </details>
+          <details>
+            <summary>체크리스트 27p에는 어떤 내용이 있나요?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <p>업체 견적서를 비교할 때 꼭 확인해야 할 20가지 항목과 예산 플래너를 담은 PDF입니다. 크몽에서 10,000원에 구매할 수 있습니다.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap cta" id="cta" aria-labelledby="ctaTitle">
+    <div class="cta-head">
+      <p class="step">NEXT STEP</p>
+      <h2 id="ctaTitle">예상 견적을 확인했다면, 다음은 실측입니다</h2>
+      <p>같은 평수라도 철거 범위·자재 등급·확장 여부에 따라 금액이 달라집니다. 인천·부천 무료 방문 실측으로 정확한 견적을 받아 보세요.</p>
+    </div>
+    <div class="cta-grid">
+      <a class="cta-card cta-primary" href="https://blog.naver.com/clroom" target="_blank" rel="noopener">
+        <span class="cta-badge">무료</span>
+        <p class="cta-kicker">인천·부천 방문 실측</p>
+        <h3>📐 인천·부천 무료 방문 실측 문의</h3>
+        <p class="cta-text">네이버 블로그로 문의하시면 평수와 현장 상황을 보고 방문 일정을 잡아 드립니다. 상담·실측·견적 모두 무료입니다.</p>
+        <span class="cta-btn">네이버 블로그로 문의하기 <span class="arr" aria-hidden="true">→</span></span>
+      </a>
+      <a class="cta-card" href="https://kmong.com/gig/919427" target="_blank" rel="noopener">
+        <span class="cta-badge">PDF · 10,000원</span>
+        <p class="cta-kicker">셀프 체크 도구</p>
+        <h3>📄 인테리어 견적비교 셀프 체크리스트 27p (10,000원)</h3>
+        <p class="cta-text">업체 견적서를 비교할 때 꼭 확인할 20가지 항목과 예산 플래너를 담은 27페이지 PDF 체크리스트입니다.</p>
+        <span class="cta-btn">크몽에서 보기 <span class="arr" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <div class="cta-links">
+      <span>다른 채널</span>
+      <a href="https://www.instagram.com/_space_id/" target="_blank" rel="noopener">인스타그램 @_space_id</a>
+      <a href="https://litt.ly/spaceid" target="_blank" rel="noopener">리틀리 모음</a>
+      <a href="https://blog.naver.com/clroom" target="_blank" rel="noopener">네이버 블로그</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p><strong>공간ID인테리어</strong> · 인천 부평·부천 아파트·상가·농막주택 리모델링</p>
+    <p>이 페이지의 견적 금액은 참고용이며 실제 계약 금액이 아닙니다.</p>
+    <p class="foot-links">
+      <a href="https://blog.naver.com/clroom" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="https://www.instagram.com/_space_id/" target="_blank" rel="noopener">인스타그램</a>
+      <a href="https://kmong.com/gig/919427" target="_blank" rel="noopener">크몽 체크리스트</a>
+      <a href="https://litt.ly/spaceid" target="_blank" rel="noopener">리틀리</a>
+    </p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="wrap" style="padding-bottom:24px;">
+    <p style="padding:16px;background:#f2ece3;border-radius:12px;">이 견적기는 JavaScript가 켜져 있어야 금액이 계산됩니다. 인천·부천 무료 방문 실측은 <a href="https://blog.naver.com/clroom">네이버 블로그</a>로 문의해 주세요.</p>
+  </div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var DATA = {"apt":{"label":"아파트","pyeongs":["18","32"],"custom":{"min":15,"max":50,"def":24,"note":"18평·32평 실측 견적을 평수에 맞춰 비례 계산한 참고값입니다."},"trades":[{"id":"demo","name":"철거·보양","desc":"바닥·주방·욕실·문틀 철거, 폐기물 처리, 현장 보양·엘리베이터 사용료","amounts":{"18":249,"32":388}},{"id":"pipe","name":"설비·배관·방수","desc":"냉·온수·배수 배관 교체, 욕실 방수·담수 테스트, 베란다 탄성코트","amounts":{"18":259,"32":409}},{"id":"elec","name":"전기·조명","desc":"분전반·배선 교체, 콘센트·스위치, LED 다운라이트·거실등·방등·식탁등","amounts":{"18":196,"32":295}},{"id":"window","name":"창호·샷시","desc":"이중창·단창 교체, 터닝도어, 현관 방화문, 단열 충진·실리콘, E보드 단열보강","amounts":{"18":677,"32":648}},{"id":"carpentry","name":"목공·마감·중문","desc":"천장 경량철골·석고보드, 몰딩·걸레받이, 방문·욕실문, 현관 3연동 중문","amounts":{"18":693,"32":765}},{"id":"tile","name":"타일·욕실","desc":"욕실·현관·주방 타일, 양변기·세면기·수전, 파티션·액세서리, 환풍기","amounts":{"18":480,"32":851}},{"id":"wallpaper","name":"도배·페인트","desc":"초배·퍼티·샌딩, 실크벽지, 현관·베란다 페인트","amounts":{"18":186,"32":304}},{"id":"floor","name":"바닥·수평","desc":{"18":"셀프레벨링, 장판(LX지인 2.5T), 현관 문턱·L몰딩","32":"셀프레벨링, 강마루, 현관 문턱·L몰딩","default":"셀프레벨링, 바닥재 시공, 현관 문턱·L몰딩"},"amounts":{"18":162,"32":457}},{"id":"kitchen","name":"주방·가구","desc":{"18":"일자형 싱크대 2.5m, 상판·후드·배기덕트, 신발장","32":"ㄱ자 싱크대 13.4M, 상판·후드·쿡탑, 안방 수납장, 신발장","default":"싱크대·상판·후드·배기덕트, 수납장·신발장"},"amounts":{"18":423,"32":695}},{"id":"final","name":"준공청소·인입이설·기타","desc":"전기·수도·가스 인입 이설, 준공 청소, 공과잡비","amounts":{"18":143,"32":178}}]},"commercial":{"label":"상가","pyeongs":["45","60"],"custom":null,"trades":[{"id":"demo","name":"철거·보양","desc":"매장 바닥·천정·칸막이·화장실 철거, 폐기물 3회, 보양·공용부 사용료","amounts":{"45":492,"60":659}},{"id":"pipe","name":"설비·배관·방수","desc":"급수·배수 배관 교체, 그리스트랩, 화장실 방수·담수 테스트, 온수기","amounts":{"45":322,"60":459}},{"id":"elec","name":"전기·조명·냉난방","desc":"전기 증설·배선 교체, 분전반, 전기 승압, 콘센트·스위치, LED 다운라이트·레일조명","amounts":{"45":756,"60":969}},{"id":"facade","name":"파사드·창호·출입문","desc":"전면 강화유리 창호, 자동문, 단열 충진, 후문 방화문","amounts":{"45":965,"60":1225}},{"id":"carpentry","name":"목공·천정·칸막이","desc":"M-BAR 천정 틀, 석고텍스 천정, 몰딩·걸레받이, 경량벽체, ABS 도어","amounts":{"45":715,"60":937}},{"id":"tile","name":"타일·화장실","desc":"화장실·현관·탕비실 타일, 도기류·수전, 큐비클, 환풍기","amounts":{"45":522,"60":920}},{"id":"paint","name":"도장·벽체마감","desc":"바탕정리·초배·퍼티·샌딩, 친환경 수성페인트 2회","amounts":{"45":198,"60":264}},{"id":"floor","name":"바닥·수평","desc":"셀프레벨링, 데코타일, 출입구 문턱·L몰딩","amounts":{"45":343,"60":454}},{"id":"counter","name":"카운터·탕비실·가구","desc":"안내 카운터, 탕비실 상판·싱크대, 후드 배기덕트, 수납장·진열장","amounts":{"45":737,"60":974}},{"id":"final","name":"소방·준공청소·인입이설·기타","desc":"스프링클러·화재감지기 이설, 유도등·소화기, 완공검사 대행, 인입 이설, 준공 청소","amounts":{"45":591,"60":782}}]},"farm":{"label":"농막주택","pyeongs":["25"],"custom":null,"trades":[{"id":"permit","name":"인허가·설계·측량","desc":"건축 설계·구조검토, 건축신고·착공신고 대행, 토목 측량","amounts":{"25":644}},{"id":"site","name":"가설·토목·터파기","desc":"가설전기·수도·울타리, 터파기, 성토·다짐, 잔토 처리","amounts":{"25":576}},{"id":"foundation","name":"기초공사","desc":"잡석·버림콘크리트, 기초 단열·철근·거푸집·레미콘, 기초 방수","amounts":{"25":1507}},{"id":"septic","name":"정화조·상하수","desc":"정화조 매설, 상수도·우수·오수 인입, 계량기·집수정","amounts":{"25":943}},{"id":"frame","name":"골조공사","desc":"경량철골 내력벽 골조, 철골 앵커·접합철물, 용접·방청 도장","amounts":{"25":836}},{"id":"roof","name":"지붕공사","desc":"지붕 트러스·OSB, 글라스울 단열, 투습방수시트, 징크 판넬, 물홈통","amounts":{"25":985}},{"id":"exterior","name":"단열·외장","desc":"외벽 단열·투습방수시트, 세라믹사이딩, 창호 주위 후레싱","amounts":{"25":963}},{"id":"pipe","name":"설비·배관·난방","desc":"급수·온수·배수 배관, 열선, 엑셀 바닥난방, 기포콘크리트, 전기보일러","amounts":{"25":797}},{"id":"elec","name":"전기·조명·냉난방","desc":"분전함, 전력 인입·접지, 옥내 배선, 콘센트·스위치, LED 조명, 통신 인입","amounts":{"25":616}},{"id":"window","name":"창호·도어","desc":"KCC 24T 로이 이중창·단창, 단열 충진, 사춤·양중·철거, 현관 방화문","amounts":{"25":677}},{"id":"carpentry","name":"목공·도어·중문","desc":"내벽·천장 석고보드, 단열 충진, 몰딩·걸레받이, 도어, 현관 3연동 중문","amounts":{"25":1063}},{"id":"tile","name":"타일·욕실","desc":"욕실 방수·담수 테스트, 욕실·주방·현관 타일, 양변기·세면기·수전, 환풍기","amounts":{"25":431}},{"id":"wallpaper","name":"도배·페인트","desc":"초배·퍼티·샌딩, 실크벽지, 내부 수성페인트, 외부 방수 도장","amounts":{"25":328}},{"id":"floor","name":"바닥재","desc":"셀프레벨링, 강마루, 현관 문턱·L몰딩","amounts":{"25":348}},{"id":"kitchen","name":"주방·가구","desc":"ㄱ자 싱크대 3.9M, 싱크볼·후드·쿡탑, 주방수전, 후드 덕트, 신발장","amounts":{"25":308}},{"id":"final","name":"준공·폐기물·공과잡비","desc":"건설폐기물 처리, 준공 청소, 사용승인 대행, 공과잡비, 임시전기·수도 철거","amounts":{"25":308}}]}};
+  var LS_KEY = 'spaceid_estimate_calc_v1';
+  var BAND = 0.10;
+  var VAT = 0.10;
+
+  var CHECK_ITEMS = [
+    { id: 'c1', text: '전용면적(평수)과 방·욕실 개수 확인하기' },
+    { id: 'c2', text: '전체 리모델링 / 부분 시공 범위 정하기' },
+    { id: 'c3', text: '철거·확장 범위 확인하기 (발코니 확장, 벽 철거)' },
+    { id: 'c4', text: '원하는 자재 등급과 브랜드 정하기' },
+    { id: 'c5', text: '관리사무소 행위허가·엘리베이터 사용 규정 확인하기' },
+    { id: 'c6', text: '공사 기간과 입주(개업) 일정 정하기' },
+    { id: 'c7', text: '현장 사진과 도면(평면도) 준비하기' },
+    { id: 'c8', text: '비교 견적 2~3곳 받아 꼼꼼히 비교하기' }
+  ];
+
+  var state = {
+    type: 'apt',
+    custom: 24,
+    pyeong: { apt: '18', commercial: '45', farm: '25' },
+    off: {},
+    checks: {}
+  };
+
+  try {
+    var raw = localStorage.getItem(LS_KEY);
+    if (raw) {
+      var s = JSON.parse(raw) || {};
+      if (s.type && DATA[s.type]) state.type = s.type;
+      if (typeof s.custom === 'number' && s.custom >= 15 && s.custom <= 50) state.custom = Math.round(s.custom);
+      if (s.pyeong && typeof s.pyeong === 'object') {
+        Object.keys(state.pyeong).forEach(function (k) {
+          if (s.pyeong[k] !== undefined && s.pyeong[k] !== null) state.pyeong[k] = String(s.pyeong[k]);
+        });
+      }
+      if (s.off && typeof s.off === 'object') state.off = s.off;
+      if (s.checks && typeof s.checks === 'object') state.checks = s.checks;
+    }
+  } catch (e) {}
+
+  function normalize() {
+    var info = DATA[state.type];
+    var pk = state.pyeong[state.type];
+    var ok = (pk === 'custom' && info.custom) || info.pyeongs.indexOf(pk) !== -1;
+    if (!ok) state.pyeong[state.type] = info.pyeongs[0];
+    state.custom = Math.max(15, Math.min(50, Math.round(state.custom || 24)));
+  }
+  normalize();
+
+  function save() {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(str) {
+    return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function fmt(n) { return Number(n).toLocaleString('ko-KR'); }
+  function man(v) {
+    v = Math.round(v);
+    if (v >= 10000) {
+      var e = Math.floor(v / 10000), m = v % 10000;
+      return e + '억' + (m ? '\u00a0' + fmt(m) + '만' : '');
+    }
+    return fmt(v) + '만';
+  }
+
+  var el = {
+    typeBtns: document.querySelectorAll('.type-btn'),
+    pyeongChips: $('pyeongChips'),
+    customPanel: $('customPanel'),
+    customVal: $('customVal'),
+    customRange: $('customRange'),
+    customNote: $('customNote'),
+    trades: $('trades'),
+    allOn: $('allOn'),
+    range: $('heroRange'),
+    vat: $('heroVat'),
+    metaType: $('metaType'),
+    metaPer: $('metaPer'),
+    metaCount: $('metaCount'),
+    checks: $('checks'),
+    chkCount: $('chkCount'),
+    chkBar: $('chkBar'),
+    chkReset: $('chkReset')
+  };
+
+  function currentPkey() { return state.pyeong[state.type]; }
+  function currentPnum() { var pk = currentPkey(); return pk === 'custom' ? state.custom : Number(pk); }
+  function offKey() { return state.type + ':' + currentPkey(); }
+  function offList() {
+    var k = offKey();
+    if (!Array.isArray(state.off[k])) state.off[k] = [];
+    return state.off[k];
+  }
+  function isOff(id) { return offList().indexOf(id) !== -1; }
+
+  function amountFor(t, pkey, pnum) {
+    if (pkey !== 'custom') return t.amounts[pkey] || 0;
+    var a18 = t.amounts['18'], a32 = t.amounts['32'];
+    var v;
+    if (pnum <= 18) v = a18 * pnum / 18;
+    else if (pnum >= 32) v = a32 * pnum / 32;
+    else v = a18 + (a32 - a18) * (pnum - 18) / 14;
+    return Math.round(v);
+  }
+
+  function descFor(t, pkey) {
+    if (typeof t.desc === 'string') return t.desc;
+    return t.desc[pkey] || t.desc['default'] || '';
+  }
+
+  function buildPyeongs() {
+    var info = DATA[state.type];
+    var html = info.pyeongs.map(function (p) {
+      return '<button type="button" class="chip pchip" data-p="' + p + '" aria-pressed="false">' + p + '평</button>';
+    }).join('');
+    if (info.custom) {
+      html += '<button type="button" class="chip pchip" data-p="custom" aria-pressed="false">기타 평수</button>';
+      el.customRange.min = info.custom.min;
+      el.customRange.max = info.custom.max;
+      el.customNote.textContent = info.custom.note;
+    }
+    el.pyeongChips.innerHTML = html;
+  }
+
+  function buildTrades() {
+    var info = DATA[state.type];
+    el.trades.innerHTML = info.trades.map(function (t) {
+      return '<li class="trade" data-id="' + t.id + '">' +
+        '<div class="t-top">' +
+          '<h3 class="t-name">' + esc(t.name) + '</h3>' +
+          '<div class="t-right">' +
+            '<span class="t-amt" data-amt></span>' +
+            '<button type="button" class="sw" role="switch" aria-checked="true" aria-label="' + esc(t.name) + ' 포함"><span class="sw-track"><span class="sw-knob"></span></span></button>' +
+          '</div>' +
+        '</div>' +
+        '<p class="t-desc" data-desc></p>' +
+        '<div class="t-bar"><span class="t-track"><span class="t-fill" data-fill></span></span><span class="t-share" data-share></span></div>' +
+      '</li>';
+    }).join('');
+  }
+
+  function render() {
+    var type = state.type, info = DATA[type];
+    var pkey = currentPkey(), pnum = currentPnum();
+
+    Array.prototype.forEach.call(el.typeBtns, function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-type') === type ? 'true' : 'false');
+    });
+
+    Array.prototype.forEach.call(el.pyeongChips.querySelectorAll('.pchip'), function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-p') === pkey ? 'true' : 'false');
+    });
+
+    if (info.custom) {
+      el.customPanel.hidden = pkey !== 'custom';
+      el.customVal.textContent = state.custom + '평';
+      el.customRange.value = state.custom;
+      var pct = (state.custom - info.custom.min) / (info.custom.max - info.custom.min) * 100;
+      el.customRange.style.setProperty('--pct', pct.toFixed(1) + '%');
+    } else {
+      el.customPanel.hidden = true;
+    }
+
+    var total = 0, onCount = 0, offCount = 0;
+    var rows = info.trades.map(function (t) {
+      var amt = amountFor(t, pkey, pnum);
+      var off = isOff(t.id);
+      if (off) offCount++;
+      else { total += amt; onCount++; }
+      return { t: t, amt: amt, off: off };
+    });
+
+    rows.forEach(function (r) {
+      var li = el.trades.querySelector('.trade[data-id="' + r.t.id + '"]');
+      if (!li) return;
+      li.classList.toggle('off', r.off);
+      li.querySelector('.sw').setAttribute('aria-checked', r.off ? 'false' : 'true');
+      li.querySelector('[data-desc]').textContent = descFor(r.t, pkey);
+      var amtEl = li.querySelector('[data-amt]');
+      var shareEl = li.querySelector('[data-share]');
+      var fillEl = li.querySelector('[data-fill]');
+      if (r.off) {
+        amtEl.textContent = '제외';
+        shareEl.textContent = '0%';
+        fillEl.style.width = '0%';
+      } else {
+        amtEl.textContent = '약 ' + man(r.amt) + '원';
+        var share = total > 0 ? Math.round(r.amt / total * 100) : 0;
+        shareEl.textContent = share + '%';
+        fillEl.style.width = Math.min(100, Math.max(2, r.amt / Math.max(total, 1) * 100)).toFixed(1) + '%';
+      }
+    });
+
+    el.allOn.disabled = offCount === 0;
+
+    el.metaType.textContent = info.label + ' ' + (pkey === 'custom' ? state.custom : pnum) + '평';
+    el.metaCount.textContent = onCount + ' / ' + info.trades.length;
+
+    if (total > 0) {
+      var min = Math.round(total * (1 - BAND));
+      var max = Math.round(total * (1 + BAND));
+      el.range.textContent = man(min) + ' ~ ' + man(max) + '원';
+      el.vat.textContent = '부가세 포함 시 ' + man(min * (1 + VAT)) + ' ~ ' + man(max * (1 + VAT)) + '원';
+      el.metaPer.textContent = '약 ' + fmt(Math.round(total / pnum)) + '만원';
+    } else {
+      el.range.textContent = '0원';
+      el.vat.textContent = '공종을 하나 이상 선택해 주세요.';
+      el.metaPer.textContent = '—';
+    }
+  }
+
+  function buildChecks() {
+    el.checks.innerHTML = CHECK_ITEMS.map(function (c) {
+      return '<li><button type="button" class="check-item" role="checkbox" aria-checked="false" data-chk="' + c.id + '">' +
+        '<span class="chk-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
+        '<span class="chk-t">' + esc(c.text) + '</span>' +
+      '</button></li>';
+    }).join('');
+  }
+
+  function renderChecks() {
+    var done = 0;
+    Array.prototype.forEach.call(el.checks.querySelectorAll('.check-item'), function (b) {
+      var on = state.checks[b.getAttribute('data-chk')] === true;
+      b.setAttribute('aria-checked', on ? 'true' : 'false');
+      if (on) done++;
+    });
+    el.chkCount.textContent = done + ' / ' + CHECK_ITEMS.length;
+    el.chkBar.style.width = (done / CHECK_ITEMS.length * 100).toFixed(1) + '%';
+    el.chkReset.disabled = done === 0;
+  }
+
+  Array.prototype.forEach.call(el.typeBtns, function (b) {
+    b.addEventListener('click', function () {
+      var t = b.getAttribute('data-type');
+      if (!DATA[t] || t === state.type) return;
+      state.type = t;
+      var info = DATA[t], pk = state.pyeong[t];
+      if (!((pk === 'custom' && info.custom) || info.pyeongs.indexOf(pk) !== -1)) state.pyeong[t] = info.pyeongs[0];
+      save();
+      buildPyeongs();
+      buildTrades();
+      render();
+    });
+  });
+
+  el.pyeongChips.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.pchip') : null;
+    if (!b) return;
+    state.pyeong[state.type] = b.getAttribute('data-p');
+    save();
+    render();
+  });
+
+  el.customRange.addEventListener('input', function () {
+    state.custom = Number(el.customRange.value) || 24;
+    save();
+    render();
+  });
+
+  el.trades.addEventListener('click', function (e) {
+    var sw = e.target.closest ? e.target.closest('.sw') : null;
+    if (!sw) return;
+    var li = sw.closest('.trade');
+    var id = li.getAttribute('data-id');
+    var list = offList();
+    var i = list.indexOf(id);
+    if (i === -1) list.push(id); else list.splice(i, 1);
+    save();
+    render();
+  });
+
+  el.allOn.addEventListener('click', function () {
+    state.off[offKey()] = [];
+    save();
+    render();
+  });
+
+  el.checks.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.check-item') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-chk');
+    if (state.checks[id] === true) delete state.checks[id]; else state.checks[id] = true;
+    save();
+    renderChecks();
+  });
+
+  el.chkReset.addEventListener('click', function () {
+    state.checks = {};
+    save();
+    renderChecks();
+  });
+
+  buildPyeongs();
+  buildTrades();
+  buildChecks();
+  render();
+  renderChecks();
+})();
+</script>
+</body>
+</html>
