@@ -461,6 +461,19 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+/* ── 셀프 실측·보수 준비물 (쿠팡 파트너스) ── */
+.picks { margin-top: 22px; }
+.picks-grid { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.pick { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper-2); }
+.pick-ic { flex: none; width: 38px; height: 38px; border-radius: 12px; background: var(--card); display: inline-flex; align-items: center; justify-content: center; font-size: 20px; }
+.pick-body { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.pick-body h3 { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
+.pick-tip { font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; }
+.pick-name { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.pick-price { font-size: 12.5px; font-weight: 700; color: var(--bronze-deep); }
+.pick-btn { align-self: flex-start; margin-top: 6px; display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--charcoal); color: var(--on-charcoal); font-size: 13px; font-weight: 700; text-decoration: none; }
+.pick-btn:hover { background: var(--bronze-deep); }
+.pick-note { margin-top: 14px; font-size: 12px; line-height: 1.6; color: var(--faint); }
 </style>
 <script type="application/ld+json">
 {
@@ -668,6 +681,91 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
       </section>
     </div>
   </div>
+
+  <section class="wrap picks" aria-labelledby="picksTitle">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <p class="step">SELF CHECK KIT</p>
+          <h2 id="picksTitle">셀프 실측·보수 준비물</h2>
+        </div>
+      </div>
+      <p class="card-sub">직접 치수를 재거나 간단한 보수를 해 볼 때 자주 쓰는 준비물입니다. 아래 버튼은 쿠팡 파트너스 제휴 링크이며, 가격·재고·배송 조건은 쿠팡에서 확인하세요.</p>
+      <ul class="picks-grid">
+        <li class="pick">
+          <span class="pick-ic" aria-hidden="true">📏</span>
+          <div class="pick-body">
+            <h3>줄자</h3>
+            <p class="pick-tip">실측 전 가로·세로 길이를 먼저 재 두면 상담이 빨라집니다.</p>
+            <p class="pick-name">탐사 고급 오토락 자동 줄자 5m</p>
+            <p class="pick-price">약 3,140</p>
+            <a class="pick-btn" href="https://link.coupang.com/a/jHBwvjGYfs" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="pick-ic" aria-hidden="true">🔩</span>
+          <div class="pick-body">
+            <h3>전동 드라이버</h3>
+            <p class="pick-tip">가구 조립·간단한 보수·몰딩 작업에 두루 쓰는 입문용 공구 세트.</p>
+            <p class="pick-name">루이빌 전동드라이버 68종 올인원 가정용공구세트</p>
+            <p class="pick-price">약 39,900</p>
+            <a class="pick-btn" href="https://link.coupang.com/a/jHByQMmbdc" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="pick-ic" aria-hidden="true">🧤</span>
+          <div class="pick-body">
+            <h3>안전장갑</h3>
+            <p class="pick-tip">철거·도색·자재 운반할 때 손을 보호하세요.</p>
+            <p class="pick-name">안전장갑 스마트그립200 그레이 코팅 작업 장갑</p>
+            <p class="pick-price">약 1,700</p>
+            <a class="pick-btn" href="https://link.coupang.com/a/jHBAdRFnki" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="pick-ic" aria-hidden="true">🩹</span>
+          <div class="pick-body">
+            <h3>마스킹 테이프</h3>
+            <p class="pick-tip">도색·실리콘 작업 전 경계에 붙여 두면 깔끔합니다.</p>
+            <p class="pick-name">엠파이어 종이 마스킹 테이프 48mm x 20m</p>
+            <p class="pick-price">약 4,990</p>
+            <a class="pick-btn" href="https://link.coupang.com/a/jHBBxraj7I" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="pick-ic" aria-hidden="true">🚪</span>
+          <div class="pick-body">
+            <h3>문풍지</h3>
+            <p class="pick-tip">창문·문틈 바람을 막아 겨울 난방비를 아껴 줍니다.</p>
+            <p class="pick-name">히트키퍼 프리미엄 신소재 20m 대용량 문풍지</p>
+            <p class="pick-price">약 19,900</p>
+            <a class="pick-btn" href="https://link.coupang.com/a/jHBC76tCj6" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="pick-ic" aria-hidden="true">🪵</span>
+          <div class="pick-body">
+            <h3>인테리어 필름</h3>
+            <p class="pick-tip">싱크대·문·책상 리폼에 쓰는 우드 무늬 필름.</p>
+            <p class="pick-name">에코필름 에어프리 싱크대 책상 문 리폼 우드 무늬목 인테리어필름</p>
+            <p class="pick-price">약 4,800</p>
+            <a class="pick-btn" href="https://link.coupang.com/a/jHBEuRDicC" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>
+          </div>
+        </li>
+        <li class="pick">
+          <span class="pick-ic" aria-hidden="true">🪣</span>
+          <div class="pick-body">
+            <h3>도배풀</h3>
+            <p class="pick-tip">벽지 보수·셀프 도배할 때 쓰는 밀가루 도배풀.</p>
+            <p class="pick-name">모네스페스 밀가루 도배풀 벽지접착제 2p</p>
+            <p class="pick-price">약 4,500</p>
+            <a class="pick-btn" href="https://link.coupang.com/a/jHBF8UaZ4e" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>
+          </div>
+        </li>
+      </ul>
+      <p class="pick-note">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 상품 가격·재고·배송 조건은 쿠팡에서 확인하세요.</p>
+    </div>
+  </section>
 
   <section class="wrap cta" id="cta" aria-labelledby="ctaTitle">
     <div class="cta-head">
